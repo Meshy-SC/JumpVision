@@ -1,8 +1,8 @@
-# JumpVision Privacy Policy — Android XR
+# JumpVision Privacy Policy — Android
 
-- **App:** JumpVision (on Google Play, for Android XR devices)
+- **App:** JumpVision (on Google Play, for Android phones, tablets and Android XR headsets)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** November 27, 2026
+- **Last updated:** December 15, 2026
 
 ---
 
@@ -22,7 +22,7 @@ JumpVision ("the app") is a side-scrolling platform game published on Google Pla
 
 Contact: **davinci.dalhi@gmail.com**
 
-This policy covers JumpVision on Android XR devices (such as Samsung Galaxy XR), installed from Google Play. JumpVision for Meta Quest has its own policy.
+This policy covers JumpVision on Android phones and tablets and on Android XR headsets (such as Samsung Galaxy XR), installed from Google Play: the same app on all of them. JumpVision for Meta Quest has its own policy.
 
 ---
 
@@ -47,9 +47,11 @@ The app talks to Google Play through the Google Play Billing library, which is G
 
 The coins you collect in JumpVision carry the Bitcoin symbol as decoration. They only add to your score. JumpVision has no cryptocurrency, wallet, mining, trading or rewards of any kind, and nothing in the game has value outside it.
 
-### 2.3 Hands, controllers, gamepads and keyboards
+### 2.3 Touches, hands, controllers, gamepads and keyboards
 
-JumpVision is a window in your space. Android XR turns where you point and pinch (with your hand or a controller) into taps on that window, as on a touch screen; a gamepad or keyboard sends its buttons. The app only receives where on its window you point and press and which buttons you press, so that you can steer the character and press buttons. This is used on the spot and is never saved or sent. The app does not read where your eyes look, your head position, your hands, your room or any camera image: Android XR keeps those to itself.
+On a phone or tablet, the app receives where you touch its screen, so that you can steer the character and press buttons; a gamepad or keyboard sends its buttons. This is used on the spot and is never saved or sent.
+
+On a headset, JumpVision is a window in your space. Android XR turns where you point and pinch (with your hand or a controller) into taps on that window, as on a touch screen; a gamepad or keyboard sends its buttons. The app only receives where on its window you point and press and which buttons you press, so that you can steer the character and press buttons. This is used on the spot and is never saved or sent. The app does not read where your eyes look, your head position, your hands, your room or any camera image: Android XR keeps those to itself.
 
 ### 2.4 Emails you send us
 
@@ -154,7 +156,7 @@ JumpVision does not request access to the camera, microphone, location, contacts
 
 ## 11. Third Parties, Advertising and Sharing
 
-JumpVision contains **no advertising, no analytics and no tracking code**. We do not sell, rent, share or transfer your data to anyone. The only other party involved is Google, which runs Android XR, Google Play and Google Play Billing, described in section 2.
+JumpVision contains **no advertising, no analytics and no tracking code**. We do not sell, rent, share or transfer your data to anyone. The only other party involved is Google, which runs Android, Android XR, Google Play and Google Play Billing, described in section 2.
 
 ---
 
