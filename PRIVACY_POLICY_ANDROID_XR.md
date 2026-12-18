@@ -2,13 +2,15 @@
 
 - **App:** JumpVision (on Google Play, for Android phones, tablets and Android XR headsets)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 15, 2026
+- **Last updated:** December 18, 2026
 
 ---
 
 ## Summary
 
-JumpVision has no accounts, no servers, no advertising and no analytics.
+JumpVision has no accounts or servers of its own, no advertising and no analytics.
+
+JumpVision has leaderboards through **Google Play Games**. If you sign in to Play Games, JumpVision sends your leaderboard scores (your Total Score and your Total Stars) to Google, and other players see them with your Play Games profile name and picture. Section 2.4 explains this.
 
 **What JumpVision collects and processes:** your **JumpVision in-app purchase data from Google Play**: the prices of its four worlds and of the All Four Worlds bundle in your currency, which of them your Google account bought in JumpVision, and a purchase reference (token) for each purchase. The app uses this data only to show prices and unlock what you bought, and it handles it on your device. Payment itself happens in Google Play's own purchase screen, with your Google account: we never see your payment details, name or email address.
 
@@ -53,7 +55,18 @@ On a phone or tablet, the app receives where you touch its screen, so that you c
 
 On a headset, JumpVision is a window in your space. Android XR turns where you point and pinch (with your hand or a controller) into taps on that window, as on a touch screen; a gamepad or keyboard sends its buttons. The app only receives where on its window you point and press and which buttons you press, so that you can steer the character and press buttons. This is used on the spot and is never saved or sent. The app does not read where your eyes look, your head position, your hands, your room or any camera image: Android XR keeps those to itself.
 
-### 2.4 Emails you send us
+### 2.4 Leaderboards (Google Play Games)
+
+JumpVision has two leaderboards, **Total Score** and **Total Stars**. Your scores are worked out from your saved game: **Total Score** is the sum of your best score on each level you have completed, and **Total Stars** is the number of stars you have earned (up to 3 per level, 240 in all). Coins are not part of either.
+
+- **Signing in:** the leaderboards use your **Google Play Games profile**. Android signs you in automatically if you already use Play Games; otherwise Google offers to create a profile when you open the leaderboards. You can play without signing in: your scores then stay on your device.
+- **What is sent:** while you are signed in, each time you complete a level, and when the app starts or you come back to it, the app sends your two scores to Google through the Google Play Games Services library, which is Google's code inside the app. Google keeps your best score for each leaderboard under your Play Games player ID. Nothing is sent before you complete your first level.
+- **What other players see:** your scores with your Play Games profile name and picture, on JumpVision's leaderboards in Google's Play Games screens (opened from **Leaderboards** on the main menu), according to your Play Games profile's visibility settings.
+- **On your device:** the app does not save the leaderboards or other players' names.
+
+Google processes your Play Games profile, player ID and scores under [Google's Privacy Policy](https://policies.google.com/privacy) and the Play Games settings of your Google account.
+
+### 2.5 Emails you send us
 
 If you email us for support or to request deletion, we receive your email address, your message, and anything you include. We use it only to answer you or to handle your request. Your email passes through our email provider. We keep it only while we handle your request. For deletion requests, we delete your email once we have confirmed the deletion to you.
 
@@ -61,7 +74,7 @@ If you email us for support or to request deletion, we receive your email addres
 
 ## 3. Data Stored on Your Device
 
-To keep your game going, the app saves the following in its private storage on your device. It is not sent to us.
+To keep your game going, the app saves the following in its private storage on your device. It is not sent to us. (Only your leaderboard scores, worked out from it, go to Google Play Games: section 2.4.)
 
 - The levels you have completed and unlocked, the stars and the best score of each level
 - The coins you have collected
@@ -83,6 +96,7 @@ The app contains no analytics or crash-reporting code. If the app crashes and yo
 ## 5. Where Your Data Is Stored and Who Can Access It
 
 - **Your purchases** are stored by **Google**, as part of your Google account, under [Google's Privacy Policy](https://policies.google.com/privacy).
+- **Your leaderboard scores** are stored by **Google** with your Play Games profile, and shown to other players (section 2.4).
 - **Your game progress** (section 3) is stored on your device, and in Android's backup if you have it turned on.
 - JumpVision has **no servers, no database and no user accounts** of its own. Google Play Console shows us order records for the worlds (an order number, the item, the price and the country) and the crash details described in section 4.
 - No data processors, service providers or partners other than Google have access to this data.
@@ -96,7 +110,8 @@ The app contains no analytics or crash-reporting code. If the app crashes and yo
 | Your purchases | On your Google account, kept by Google under Google's Privacy Policy. |
 | Where you point and press | Not kept: used on the spot. |
 | Data on your device (section 3) | Until you clear the app's storage or uninstall the app. |
-| Emails you send us | While we handle your request (section 2.4). |
+| Your leaderboard scores (Play Games) | Kept by Google with your Play Games profile until you delete your Play Games data (section 7). |
+| Emails you send us | While we handle your request (section 2.5). |
 
 ---
 
@@ -112,9 +127,11 @@ You can delete it yourself, immediately: **uninstalling JumpVision**, or clearin
 
 Your purchases are part of your Google account. You can manage or delete the data Google holds about your account with Google's own tools, described in [Google's Privacy Policy](https://policies.google.com/privacy). We hold no copy of this data.
 
+Your leaderboard scores belong to your Play Games profile. You can delete your Play Games data for JumpVision, or your whole Play Games profile, in your Google account's Play Games settings.
+
 ### Ask us
 
-Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**. Within **30 days**, we delete any emails you have sent us, help you remove the data described above, and confirm the deletion to you by email.
+Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**. Within **30 days**, we hide your entries from JumpVision's leaderboards (give us your Play Games profile name so we can find them; Google lets developers hide a player's scores, and only you can delete them, as described above), delete any emails you have sent us, help you remove the data described above, and confirm the deletion to you by email.
 
 We will not refuse a deletion request. No law requires us to keep any of this data.
 
@@ -136,19 +153,20 @@ You can also complain to a data protection authority. In France, that is the CNI
 **Legal basis (for users in the EEA and the UK):**
 
 - We use your purchases to deliver what you bought. This is necessary to perform our contract with you.
+- We send your scores to the leaderboards only while you are signed in to Play Games, because they are part of the game you chose to play. This is our legitimate interest, and you can sign out, delete your Play Games data or ask us to hide your entries at any time (section 7).
 - We use your emails because you asked us something. This is our legitimate interest.
 
 ---
 
 ## 9. Network Activity
 
-The game itself plays offline and opens no network connection of its own. The app uses the network only through Google Play and the Google Play Billing library, for purchases: prices, Google Play's purchase screen, the list of your purchases, and confirming each purchase (section 2.1).
+The game itself plays offline and opens no network connection of its own. The app uses the network only through Google Play: through the Google Play Billing library for purchases (prices, Google Play's purchase screen, the list of your purchases, and confirming each purchase, section 2.1), and through the Google Play Games Services library for the leaderboards (section 2.4).
 
 ---
 
 ## 10. System Permissions
 
-- **Google Play billing (`com.android.vending.BILLING`), Internet (`INTERNET`) and network state (`ACCESS_NETWORK_STATE`):** added by the Google Play Billing library, used only for purchases with Google Play.
+- **Google Play billing (`com.android.vending.BILLING`), Internet (`INTERNET`) and network state (`ACCESS_NETWORK_STATE`):** added by the Google Play Billing and Google Play Games Services libraries, used only for purchases with Google Play and the leaderboards.
 
 JumpVision does not request access to the camera, microphone, location, contacts, files outside its own storage, or any advertising identifier.
 
@@ -156,7 +174,7 @@ JumpVision does not request access to the camera, microphone, location, contacts
 
 ## 11. Third Parties, Advertising and Sharing
 
-JumpVision contains **no advertising, no analytics and no tracking code**. We do not sell, rent, share or transfer your data to anyone. The only other party involved is Google, which runs Android, Android XR, Google Play and Google Play Billing, described in section 2.
+JumpVision contains **no advertising, no analytics and no tracking code**. We do not sell, rent, share or transfer your data to anyone. The only other party involved is Google, which runs Android, Android XR, Google Play, Google Play Billing and Google Play Games, described in section 2. Other players see your Play Games profile name, picture and leaderboard scores (section 2.4).
 
 ---
 
@@ -168,7 +186,7 @@ JumpVision is meant for teens and adults. It never asks for personal details, an
 
 ## 13. Security
 
-We keep no copy of your data on any server. The data on your device is kept in the app's private storage, which other apps cannot read.
+We keep no copy of your data on any server. The data on your device is kept in the app's private storage, which other apps cannot read. Your leaderboard scores are sent to Google through Google's own library.
 
 ---
 
