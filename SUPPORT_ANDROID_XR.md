@@ -5,7 +5,7 @@ Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 
 ## Playing
 
-Phones and tablets need Android 12L or later; the game plays in landscape.
+Phones and tablets need Android 10 or later; the game plays in landscape.
 
 
 - **The goal:** run and jump through each level and reach the green **Confirmed** banner before the clock runs out (200 seconds). Every tenth level is a Vault with a boss to defeat instead.
